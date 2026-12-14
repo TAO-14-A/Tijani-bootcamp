@@ -59,7 +59,7 @@ report that similarity alongside the prediction.
 
 ## What I found
 
-Write your paragraph here, between the triple quotes. Replace this text completely.
+My model predicts how potent compounds are against EGFR(pIC50).It is decent on familiar chemistry(R2 0.695)but only modest on new scaffolds(R2 0.326),and the 0.326 is the one a chemist should trust because a random split has close analogues on both sides. It correctly gave paracetamol and caffeine low potency,so it passes the sanity check but i wouldnt use it for new scaffolds, compounds far from the training data, or to replace a lab assay.
 
 ## Limitations
 
